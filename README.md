@@ -240,5 +240,5 @@ This is useful for checking the history of a food batch and improving traceabili
 
 ## Project Status
 
-This project was developed as an academic project to demonstrate the use of blockchain and AI in food supply chain tracking.
+This project was developed as an academic project to demonstrate the use of blockchain and AI in food supply chain tracking
 
